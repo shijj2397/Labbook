@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>实验台 Labbook · 桌面版下载</title>
+  <meta name="description" content="下载 Mac 和 Windows 版实验台。离线写实验记录，插入图片、编辑表格，导出 Word。">
+  <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iOSIgZmlsbD0iIzI0M2I2NSIvPjxwYXRoIGQ9Ik0yNSAxNGgxNG0tMTEgMHYxNUwxNyA0NmEzIDMgMCAwIDAgMi41IDQuNWgyNUEzIDMgMCAwIDAgNDcgNDZMMzYgMjlWMTRNMjMgMzloMTgiIHN0cm9rZT0iI2ZmZmRmNyIgc3Ryb2tlLXdpZHRoPSIzLjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZmlsbD0ibm9uZSIvPjwvc3ZnPgo=">
+  <style>
+*{box-sizing:border-box}
+:root{font:16px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;color:#142f54}
+body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 86% 37%,#caebf8a6,transparent 52%),linear-gradient(155deg,#f5fcff,#f9fcff 54%,#f0f9fc)}
+header,main,footer{max-width:1260px;width:89%;margin:auto}
+header,nav,.brand,.version,.downloads,.downloads a,.title,.migration{display:flex;align-items:center}
+header{height:92px;justify-content:space-between}
+a{color:inherit;text-underline-offset:5px}
+header a,.downloads a{text-decoration:none}
+.brand{font-size:21px;font-weight:760;gap:10px}
+.brand span{font-size:15px;letter-spacing:-.03em}
+nav{gap:28px;font-size:14px}
+nav a:hover,summary:hover{color:#14729d}
+.hero{display:grid;grid-template-columns:45% 50%;gap:5%;align-items:center;padding:clamp(50px,10vh,135px) 0}
+.version{font-size:13px;font-weight:600;gap:9px;color:#22617c}
+i{border-radius:100%;width:7px;height:7px;background:#128d92;box-shadow:0 0 0 4px #d4efef}
+h1,h2,h3,h4,p{margin:0}
+h1{font-size:clamp(68px,8.7vw,128px);line-height:1.04;letter-spacing:-.056em;margin:19px 0}
+h1 span{color:#2369a4}
+h2{font-size:clamp(26px,2.4vw,36px);letter-spacing:.015em}
+p{color:#536882;font-size:16px;line-height:1.9;margin:15px 0}
+.intro p{max-width:420px}
+.downloads{gap:10px;margin:26px 0 16px;flex-wrap:wrap}
+.downloads a,button{background:#193864;color:white;border:1px solid #193864;border-radius:11px;padding:14px 21px;gap:11px;font-size:15px;font-weight:600;cursor:pointer;transition:transform .18s}
+.downloads a.secondary,.migration button{background:#ffffffbb;border:1px solid #bdcfe1;color:#14375c}
+.downloads a:hover,button:hover{transform:translateY(-2px);box-shadow:0 6px 14px #2b629c17}
+.downloads svg{width:20px;height:20px;fill:currentColor}
+small,footer{font-size:12px;color:#596e87}
+.preview{position:relative;container-type:inline-size}
+.preview:before{content:"";position:absolute;inset:-12% -6%;background:radial-gradient(#5babc440 1px,transparent 1.4px);background-size:17px 17px;mask-image:linear-gradient(to right,transparent,#000)}
+.window{position:relative;background:#e8eef5;overflow:hidden;border:1px solid white;box-shadow:0 26px 56px #28557924,0 1px 5px #28557921;transform:perspective(1400px) rotateY(-7deg) rotateZ(2deg);border-radius:2.6cqw;font-size:2.45cqw;padding-bottom:4cqw}
+.title{padding:2cqw 3cqw;font-size:2.1cqw;font-weight:600;gap:26cqw;color:#e5f1ff;background:#213e68}
+.title span{color:#a7c7e4;font-size:2.1cqw}
+.tools{padding:1.35cqw 5cqw;background:#fff;border-bottom:1px solid #e1e9ee;font-size:2.15cqw}
+.tools b{float:right;color:#147967}
+.second{color:#496485}
+.sheet{margin:3.6cqw 8cqw 0;padding:5.6cqw 6.4cqw;background:white;box-shadow:0 1px 6px #2e476219}
+h3{font-size:4.2cqw}
+.meta,.caption{color:#627c96;font-size:1.9cqw}
+.meta{border-bottom:1px solid #9db4ca;padding:1.5cqw 0 2.2cqw;margin-bottom:3cqw}
+.chart{margin:1.8cqw 0 2.5cqw;display:flex;gap:5%;align-items:center}
+.chart svg{width:58%}
+table{width:37%;font-size:2cqw;border-block:1.5px solid;border-collapse:collapse;font-variant-numeric:tabular-nums;text-align:center}
+th{border-bottom:1px solid}
+.caption{text-align:center}
+.help{border-top:1px solid #ccdeea}
+details{border-bottom:1px solid #ccdeea;padding:21px 0}
+summary{cursor:pointer;list-style:none;font-weight:600}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"＋";float:right}
+details[open] summary:after{content:"−"}
+details p{max-width:840px;font-size:14px}
+footer{padding:30px 0 50px}
+button,input{font:inherit;font-size:14px;padding:10px 15px}
+input{border:1px solid #b2c8db;border-radius:8px;margin:4px 0;max-width:100%}
+.migration{gap:10px;flex-wrap:wrap}
+#legacy{padding:12px 20px;background:#fff2cb}
+#status{font-weight:600;color:#1b4779}
+@media(max-width:960px){.hero{grid-template-columns:1fr;padding:40px 0 60px;gap:50px}.intro{text-align:center}.intro p{margin-inline:auto}.version,.downloads{justify-content:center}.preview{max-width:580px;width:98%;margin:auto}.window{transform:none}header{height:70px}.brand span{display:none}nav{gap:15px;font-size:13px}.downloads a{font-size:14px;padding:13px 15px;gap:8px}}
+@media(max-width:440px){.downloads a{padding:11px 9px;font-size:13px}.brand{font-size:17px}.brand img{width:28px;height:28px}nav{gap:10px}.intro small{font-size:11px}}
+
+.downloads a{padding:13px 20px;line-height:1.45;justify-content:center;text-align:left;min-width:166px}
+.downloads a svg{width:24px;height:24px;flex-shrink:0}
+.downloads a small{display:block;color:inherit;font-size:11px;opacity:.82;font-weight:450;margin-top:1px}
+.guide{color:#405c79;font-size:14px;line-height:1.85}
+.guide div+div{margin-top:5px}
+.steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px;font-size:14px;line-height:1.85;margin:24px 0}
+.steps h3{font-size:17px}
+.steps ol{padding-left:1.4em;margin:8px 0 12px;color:#405c79}
+.steps .alternate{color:#1e6093}
+@media(min-width:961px) and (max-width:1080px){.downloads a{min-width:0;padding:13px 14px}}
+@media(max-width:680px){.steps{grid-template-columns:1fr;gap:22px}.downloads a{padding:12px 10px;min-width:0}.downloads a svg{width:19px;height:19px}.guide{font-size:13px}}
+@media(max-width:360px){.downloads{flex-direction:column;align-items:stretch}.downloads a{justify-content:flex-start;padding-left:22%}}
+
+</style>
+  <script type="module">
+const q=s=>document.querySelector(s);
+const platform=navigator.userAgentData?.platform||navigator.platform||"";
+const os=/^Win/i.test(platform)?"windows":/^Mac/i.test(platform)&&navigator.maxTouchPoints<2?"mac":"";
+const downloads=q(".downloads");
+function recommend(id){
+  document.querySelectorAll("[data-help]").forEach(node=>node.hidden=!!id&&node.dataset.help!==id);
+}
+if(os){
+  const best=q('[data-os="'+os+'"]');
+  downloads.prepend(best);
+  best.setAttribute("title","推荐用于当前电脑");
+  q(".steps").prepend(q("#"+os+"-steps"));
+}
+downloads.lastElementChild.classList.add("secondary");
+recommend(os);
+downloads.addEventListener("click",event=>{
+  const id=event.target.closest("[data-os]")?.dataset.os;
+  if(id)recommend(id);
+});
+function expand(){
+  const target=["#start","#transfer"].includes(location.hash)?q(location.hash):null;
+  if(target)target.open=true;
+}
+window.addEventListener("hashchange",expand);
+for(const a of document.querySelectorAll('a[href^="#"]'))a.onclick=()=>q(a.hash).open=true;
+expand();
+</script>
+</head>
+<body>
+<header><a class="brand" href="./"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iOSIgZmlsbD0iIzI0M2I2NSIvPjxwYXRoIGQ9Ik0yNSAxNGgxNG0tMTEgMHYxNUwxNyA0NmEzIDMgMCAwIDAgMi41IDQuNWgyNUEzIDMgMCAwIDAgNDcgNDZMMzYgMjlWMTRNMjMgMzloMTgiIHN0cm9rZT0iI2ZmZmRmNyIgc3Ryb2tlLXdpZHRoPSIzLjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZmlsbD0ibm9uZSIvPjwvc3ZnPgo=" width="36" height="36" alt="">实验台 <span>Labbook</span></a>
+<nav><a href="#start">安装说明</a><a href="#transfer">旧版数据迁移</a></nav></header>
+<main>
+
+<section class="hero">
+<div class="intro">
+  <span class="version"><i></i> 桌面版　v2.3.0</span>
+  <h1>Lab<span>book</span></h1>
+  <h2>专心写好每一次实验。</h2>
+  <p>边写边分页，选中文字就能改格式。按标题、图表跳转，查找替换正文和表格里的文字，随时导出 Word。</p>
+  <div class="downloads" aria-label="下载安装包">
+  <a href="https://github.com/shijj2397/Labbook/releases/download/v2.3.0/Labbook-2.3.0-macOS.dmg" download data-os="mac"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M17 1c.2 2.7-1.9 5-4.5 5 .1-2.6 2-4.7 4.5-5M20.7 8.2c-4.5 2.6-3.1 8.1.6 9.1-1 2.7-3.1 5.7-5.3 5.7-1.4 0-2.3-1-4-1s-2.9 1-4 1C4 23-1 12 4.8 7.5 7.6 5.2 10.1 7 12 7c2.3 0 5.2-2.7 8.7 1.2"/></svg><span>下载 Mac 版<small>DMG · 1.3 MB</small></span></a>
+  <a href="https://github.com/shijj2397/Labbook/releases/download/v2.3.0/Labbook-2.3.0-Setup-x64.exe" download data-os="windows"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M1 4l9-1.3V11H1zm11-1.6L23 1v10H12zM1 13h9v8.3L1 20zm11 0h11v10l-11-1.5z"/></svg><span>下载 Windows 版<small>EXE · x64 · 2.5 MB</small></span></a>
+  </div>
+  <div class="guide" aria-live="polite">
+    <div data-help="mac"><strong>Mac</strong>　打开 DMG，把「实验台」拖到「应用程序」。<br><small>macOS 14 及以上 · Apple 芯片与 Intel 通用</small></div>
+    <div data-help="windows"><strong>Windows</strong>　双击 EXE，按向导安装并选择快捷方式。<br><small>64 位 Windows · 需要 Microsoft Edge WebView2</small></div>
+  </div>
+</div>
+<div class="preview" aria-label="实验记录排版示意">
+<div class="window"><div class="title"><span>● ● ●</span>实验台　/　光谱分析</div>
+<div class="tools">开始　　 插入　　 布局　　 视图 <b>已保存 ✓</b></div>
+<div class="tools second">宋体 ﹀　12 磅　 |　 <strong>B</strong>　 <em>I</em>　 <u>U</u>　 |　 图片　 表格</div>
+<div class="sheet">
+<h3>标准曲线测定</h3><div class="meta">12 月 14 日　　 /　　 光谱分析　　 /　　 第 03 次</div>
+<h4>实验结果</h4>
+<div class="chart">
+<svg viewBox="0 0 260 155" fill="none" stroke="#92b6d0"><path d="M25 14V135H250"/><path stroke-dasharray="3 4" d="M25 34H250M25 68H250M25 102H250"/><path d="M33 126L236 18" stroke="#3774ad" stroke-width="2.5"/><g fill="#20578b" stroke="white" stroke-width="2"><circle cx="35" cy="124" r="5"/><circle cx="84" cy="101" r="5"/><circle cx="135" cy="70" r="5"/><circle cx="185" cy="47" r="5"/><circle cx="235" cy="17" r="5"/></g></svg>
+<table><thead><tr><th>编号</th><th>吸光度</th></tr></thead><tbody><tr><td>01</td><td>0.08</td></tr><tr><td>02</td><td>0.25</td></tr><tr><td>03</td><td>0.46</td></tr><tr><td>04</td><td>0.63</td></tr><tr><td>05</td><td>0.82</td></tr></tbody></table>
+</div><div class="caption">图 1　吸光度随浓度的变化</div>
+</div></div></div>
+</section>
+<section class="help">
+<details id="start"><summary>安装说明</summary>
+<p>请先保存记录、导出 ZIP 备份并退出旧版。从 1.x 升级时，请先完成<a href="#transfer">旧版数据迁移</a>中的备份步骤。</p>
+<div class="steps">
+<section id="mac-steps">
+<h3>macOS</h3>
+<ol><li>打开下载的 DMG，将左侧「实验台」拖到右侧「应用程序」。升级时选择「替换」。</li>
+<li>复制完成后推出磁盘映像，在「应用程序」中打开实验台。</li>
+<li>如需固定到程序坞，可将「应用程序」里的实验台拖到程序坞。</li></ol>
+<a class="alternate" href="https://github.com/shijj2397/Labbook/releases/download/v2.3.0/Labbook-2.3.0-macOS.pkg" download>改用 Mac 安装向导（PKG · 0.4 MB）</a>
+</section>
+<section id="windows-steps">
+<h3>Windows x64</h3>
+<ol><li>双击文件名以 Setup-x64.exe 结尾的安装程序。</li><li>按向导安装，按需勾选「创建桌面快捷方式」。</li><li>从开始菜单打开实验台，也可右键将它固定到任务栏。</li></ol>
+<a class="alternate" href="https://developer.microsoft.com/microsoft-edge/webview2/" target="_blank" rel="noopener noreferrer">前往微软下载 WebView2 运行时 ↗</a>
+</section>
+</div>
+<p>安装包没有商业发行签名，macOS 版尚未公证。系统可能会提示无法验证开发者。请核对来源和 <a href="https://github.com/shijj2397/Labbook/releases/download/v2.3.0/SHA256SUMS.txt">SHA-256 校验值</a>，遵循所在单位的软件安装要求。</p>
+</details>
+<details id="transfer"><summary>旧版数据迁移</summary>
+<p>新版只在本机保存，不会自动同步或导入。请在原浏览器或旧版客户端导出 ZIP，再到桌面版「备份与设置」中选择「导入备份」。云端和本机工作簿需要分别下载。核对完整前请保留旧数据。</p>
+<p>旧版浏览器数据需要在原浏览器或客户端中导出。请前往<a href="https://bench-labbook-cn-261213.breezycurl32.chatgpt.site/#transfer">原网站的旧版数据迁移入口</a>。如无法访问，请先保留原应用和浏览器数据。</p>
+</details><details id="history"><summary>版本与更新</summary>
+<p>从桌面版 2.0–2.2 升级前，请在「备份与设置」导出 ZIP 备份并退出程序。使用同一台电脑上的原系统账号覆盖安装，无需重新导入。请保管好备份。</p>
+<p><a href="https://github.com/shijj2397/Labbook/releases">查看所有版本与更新说明</a></p>
+</details></section>
+</main><footer>实验台　/　Labbook　 ·　 桌面版</footer>
+</body></html>
